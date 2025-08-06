@@ -1,0 +1,64 @@
+# Dart & Flutter
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+generated_plugin_registrant.dart
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Xcode (iOS/macOS)
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Runner.xcworkspace/
+ios/Pods/
+ios/.symlinks/
+ios/Podfile.lock
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/.symlinks/
+macos/Podfile.lock
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+android/.idea/
+
+# Web
+web/.dart_tool/
+
+# Windows
+windows/Flutter/
+windows/build/
+windows/.dart_tool/
+windows/.idea/
+
+# Linux
+linux/Flutter/
+linux/build/
+linux/.dart_tool/
+linux/.idea/
+
+# Fuchsia
+.fuchsia/
+
+# Others
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+
+# Environment secrets (if any)
+.env
